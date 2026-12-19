@@ -1,0 +1,17 @@
+@startuml
+start
+:ввести x;
+if (дані коректні?) then (ні)
+  :повідомлення про помилку;
+  stop
+endif
+if (x < -2) then (так)
+  :r := x*x - 4;
+elseif (x <= 2) then (так)
+  :r := x;
+else
+  :r := 4;
+endif
+:вивести r;
+stop
+@enduml

@@ -1,0 +1,11 @@
+@startuml
+start
+:ввести x, y;
+:r2 := x*x + y*y;
+if (x>=0 і y>=0 і 1<=r2<=4) then (так)
+  :вивести "належить";
+else
+  :вивести "не належить";
+endif
+stop
+@enduml

@@ -1,0 +1,16 @@
+@startuml
+start
+repeat
+  :вивести меню;
+  :ввести menu;
+  switch (menu)
+  case (1) :task_if38();
+  case (2) :task_if31();
+  case (3) :task_if27();
+  case (4) :task_geom();
+  case (-1) :Exit;
+  case (інше) :Wrong task;
+  endswitch
+repeat while (menu != -1)
+stop
+@enduml
